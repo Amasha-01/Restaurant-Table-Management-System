@@ -1,0 +1,54 @@
+AS2022406_KAAD_JAYAWARDHANE
+
+# Project Name
+RestaurantManagementSystem
+XYZ Restaurant Table Reservation System
+CSC 110 2.0 Object Oriented Programming 
+Final Assignment – 2024 (AS2022)
+
+##Description
+This project is a simple Java application designed to demonstrate the use of NetBeans IDE for development . It includes basic functionalities such as input, processing and output.
+
+##Features 
+- User Authentication (Login, Register)
+- User Role Management (Admin, User)
+- Admin Authentication (Login)
+- Tables Management (Add, Edit, Delete, Search, view)
+- Customers Management (Add, Edit, Delete, Search, view)
+- Bookings Management (Add, Edit, Delete, Search, view, check Availability)
+- Payment Management(view)
+- Book tables for given date and time, continues period everyday or specific days
+- Check Availability of tables for given date, time and day.
+- Make Payment and Print Invoice.
+
+## Prerequisites
+- Java Development Kit (JDK) 
+- Apache NetBeans IDE 
+- MySQL Database Server
+- XAMPP open- source cross-platform web server solution 
+- phpMyAdmin
+
+
+###Installation
+1. Download and install NetBeans IDE from [NetBeans Downloads](https://netbeans.apache.org/download/).
+2. Download the ZIP file and extract it.
+3. Open NetBeans and select File > Open Project.
+4. Navigate to the extracted project directory and select it.
+5. Download and install XAMPP from https://www.apachefriends.org/download.html
+6. Open the restaurant.sql file with phpMyAdmin using XAMPP
+7. Update the src/main/resources/config.properties file with your MySQL database credentials.
+8. In NetBeans, right-click on the project root and select Build.
+ 
+
+## Usage
+1. Once the project is open in NetBeans, build it by selecting Build > Build Main Project.
+2. Run the project by selecting Run > Run Main Project.
+3. Use the following credentials for the initial login of Admin 
+      - username : admin
+      - password : admin123
+4. Signup customers with NIC, Name, Phone Number, Email, Username and Password 
+5. Use the data of Signed Up customers to login through User Login
+6. Use the navigation bar to access different features such as managing customers, tables, bookings and payment
+7. use menu bar to access different features such as make booking, check availability, view table details, home page, about us page, contact us page and logout.
+
+Author : AS2022406_KAAD_JAYAWARDHANE
